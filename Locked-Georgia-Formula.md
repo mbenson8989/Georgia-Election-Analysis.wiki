@@ -12,6 +12,19 @@
 
 Without R, S is a vote share, not Nebraska's gap G, and ΔS is not ΔG. ΔS compares a county with its own 2022 certified result.
 
+## Final fitted equation (Georgia)
+
+Georgia has no party registration, so this is **not** a reverse-factoring constant. It is a straight-line fit of each county's 2026 Democratic share on its own 2022 share. That's the year-over-year comparison these pages use in place of registration.
+
+$$S_{2026}^* = 6.40 + 0.992 \times S_{2022}$$
+
+- **Constant:** 6.40 points. **Multiplier:** 0.992.
+- **Fit:** ordinary least squares across all 159 counties, each county weighted equally. R² = 0.975, root-mean-square error = 2.54 points.
+- **Plain reading:** a county's 2026 share came out at about its 2022 share plus 6.4 points, almost the same shift in every county. The mean ΔS is +6.15 points.
+- **Largest departure from the line:** Whitfield, 10.16 points above it, the ceiling county.
+- **Inputs:** S values from the verified county table (`ga_gov_2022_2026_by_population.csv`), recomputed from the raw Democratic votes and ballots cast. 2026 is UNOFFICIAL\*, so the constant and multiplier can change at certification.
+- This line describes the pattern. It does not estimate "extra" votes, and it makes no claim about cause.
+
 ## Blank template
 
 | Line | Item | 2022 | 2026\* |
