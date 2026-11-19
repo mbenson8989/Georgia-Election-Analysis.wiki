@@ -10,7 +10,7 @@ Georgia voters do not register by party. The Secretary of State counts registere
 
 That makes Nebraska's reverse-factoring step **unnecessary in Georgia**. The base metric works on its own: **Democratic governor votes ÷ total ballots cast**. Without a registration share, that number is the Democratic vote share (S), not a gap. These pages compare each county's 2026\* share against its own 2022 SOS-certified share (ΔS). The reverse solve adds nothing without a registration baseline to compare against. So no residual, no "implied extra votes" figure and **no Georgia reverse-factoring constant** are computed. The constant is **not computable (no party registration)**, and no stand-in has been used. See [Reverse Math](Reverse-Math).
 
-## Pages
+## Contents
 
 1. [Reverse Math](Reverse-Math): statewide, then all 159 counties (largest to smallest), and why the reverse step is not needed here
 2. [Locked Georgia Formula](Locked-Georgia-Formula): the equation, with a blank fill-in template
